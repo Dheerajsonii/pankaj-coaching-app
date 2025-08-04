@@ -1,0 +1,6 @@
+body { font-family: Arial; margin: 0; padding: 0; }
+nav { background: #333; color: white; display: flex; }
+nav button { flex: 1; padding: 10px; background: #444; color: white; border: none; cursor: pointer; }
+nav button.active { background: #111; }
+.hidden { display: none; }
+#admin-view, #home-view, #login-view { padding: 20px; }

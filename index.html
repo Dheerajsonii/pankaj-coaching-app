@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Pankaj Coaching Center</title>
+</head>
+<body>
+  <nav>
+    <button id="home-btn" class="active">Home</button>
+    <button id="admin-btn">Admin</button>
+  </nav>
+  <div id="login-view" class="hidden">
+    <input id="admin-password" type="password" placeholder="Enter Admin Password" />
+    <button onclick="adminLogin()">Login</button>
+  </div>
+  <div id="home-view">
+    <h1>Welcome to PCC</h1>
+    <div id="notes-container"></div>
+  </div>
+  <div id="admin-view" class="hidden">
+    <button id="add-content-btn">+ Add Content</button>
+    <button id="refresh-btn">Refresh</button>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
